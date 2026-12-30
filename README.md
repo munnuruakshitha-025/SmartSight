@@ -60,7 +60,7 @@ content management.
 
 ### Architecture Diagram
 
-![SmartSight System Architecture](docs/Architecture.png)
+![SmartSight System Architecture](docs/screenshots/Architecture.png)
 
 ### Application Workflow
 
