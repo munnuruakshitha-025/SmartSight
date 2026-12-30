@@ -81,3 +81,9 @@ content management.
 - Privacy Rule Engine
 - Protected Content Module
 - Local Database Module
+
+ ## Application Screenshots
+
+### Dashboard
+
+![SmartSight Dashboard](docs/screenshots/Dashboard.jpeg)
