@@ -82,8 +82,53 @@ content management.
 - Protected Content Module
 - Local Database Module
 
- ## Application Screenshots
+## Application Screenshots
 
-### Dashboard
+### Dashboard and Authentication
 
-![SmartSight Dashboard](docs/screenshots/Dashboard.jpeg)
+| Dashboard | Login |
+|:---:|:---:|
+| ![Dashboard](docs/screenshots/Dashboard.jpeg) | ![Login](docs/screenshots/Login.jpeg) |
+
+### People Management
+
+| Manage People | Face Recognition |
+|:---:|:---:|
+| ![Manage People](docs/screenshots/ManagePeople.jpeg) | ![Face Recognition](docs/screenshots/faceRecognition.jpeg) |
+
+### Live Face Recognition
+
+| Live Face Recognition | Face Recognition Results |
+|:---:|:---:|
+| ![Live Face Recognition](docs/screenshots/LiveFaceRecognition.jpeg) | ![Recognition Results](docs/screenshots/faceRecognition_01.jpeg) |
+
+### Privacy Settings
+
+| Privacy Settings | Privacy Configuration |
+|:---:|:---:|
+| ![Privacy Settings](docs/screenshots/PrivacySettings.jpeg) | ![Privacy Configuration](docs/screenshots/PrivacySetting_01.jpeg) |
+
+### Dynamic Privacy Decisions
+
+![Privacy Decisions](docs/screenshots/PrivacyDecisions.jpeg)
+
+### Protected Content
+
+![Protected Content](docs/screenshots/ProtectedContent.jpeg)
+
+### Protected Gallery
+
+| Protected Gallery | Gallery Privacy |
+|:---:|:---:|
+| ![Protected Gallery](docs/screenshots/protectedGallery.jpeg) | ![Gallery Privacy](docs/screenshots/ProtectedGallery_01.jpeg) |
+
+### Protected Files and Contacts
+
+| Protected Files | Protected Contacts |
+|:---:|:---:|
+| ![Protected Files](docs/screenshots/ProtectedFiles.jpeg) | ![Protected Contacts](docs/screenshots/ProtectedContacts.jpeg) |
+
+### Protected Messages
+
+![Protected Messages](docs/screenshots/ProtectedMessages.jpeg)
+
