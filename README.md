@@ -2,6 +2,10 @@
 
 ### Identity-Based Dynamic Privacy Management System
 
+[![SmartSight App Icon](app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp)](https://github.com/munnuruakshitha-025/SmartSight/releases/download/v1.0.0/SmartSight-v1.0.0.apk)
+
+**[⬇ Download SmartSight v1.0.0 APK](https://github.com/munnuruakshitha-025/SmartSight/releases/download/v1.0.0/SmartSight-v1.0.0.apk)**
+
 SmartSight is an Android application that dynamically manages
 user privacy based on face recognition and personalized privacy
 rules.
